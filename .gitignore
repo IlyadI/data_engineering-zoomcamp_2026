@@ -1,3 +1,5 @@
 *.parquet
 logs
 **/__pycache__
+data/*
+.venv
