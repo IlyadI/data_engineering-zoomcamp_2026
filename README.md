@@ -1,6 +1,4 @@
-# data_engineering-zoomcamp_2026
-
-## Homework 1: Docker, SQL and Terraform  
+# Homework 1: Docker, SQL and Terraform  
 This repository contains the solution for Homework 1.  
 It covers local PostgreSQL setup with Docker, data ingestion and SQL queries.
 
@@ -19,7 +17,7 @@ Connect to the database:
 ```bash
 docker exec -it postgres psql -U root -d ny_taxi
 ```
-# Data ingestion
+## Data ingestion
 Input data is stored locally in the data/ directory.
 Ingestion is performed using a parameterized script:
 
@@ -35,11 +33,11 @@ python ingest_data.py \
   --month=<month> \
   --chunksize=<chunk_size>
 ```
-# Answers
+## Answers
 Question 1. What's the version of pip in the python:3.13 image?
 ```bash
 docker run -it --entrypoint=bash  python:3.13.11-slim
 pip -V
 ```
 Output: "pip 25.3 from /usr/local/lib/python3.13/site-packages/pip (python 3.13)"
-All SQL queries used to answer questions 3–6 are stored in: 
+All SQL queries used to answer questions 3–6 are stored [here](https://github.com/IlyadI/data_engineering-zoomcamp_2026/blob/main/sql/ny_taxi.sql)
